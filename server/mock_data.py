@@ -35,5 +35,11 @@ recent_transactions = load_json_file('transactions.json')
 # Load purchase orders
 purchase_orders = load_json_file('purchase_orders.json')
 
+# Restocking: lead time in days per product category
+lead_times = load_json_file('lead_times.json')
+
+# Restock orders submitted via the API (in-memory only; resets on server restart)
+restock_orders = []
+
 # All data is now loaded from JSON files in the data/ directory
 # This allows for easier maintenance and updates of the sample data
